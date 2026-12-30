@@ -7,6 +7,10 @@ from langchain_core.messages import HumanMessage
 from langchain_openai import ChatOpenAI
 from tavily import TavilyClient
 
+# --- BETTER PRACTICE: using Tavily's own LangChain search wrapper
+# from langchain_tavily import TavilySearch
+# tools = [TavilySearch()]
+
 tavily = TavilyClient()
 
 @tool
